@@ -31,7 +31,9 @@
 #include "event_handlers.h"
 
 // Set this to 1 to disable the fast idle optimisation for debugging
+#ifndef IPI_DEBUG_NO_FAST_IDLE
 #define IPI_DEBUG_NO_FAST_IDLE 0
+#endif
 
 #define REGISTER_BITS util_width(register_t)
 
